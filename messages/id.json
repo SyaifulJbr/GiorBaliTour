@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "cars": "Mobil",
+    "about": "Tentang",
+    "contact": "Kontak",
+    "login": "Masuk",
+    "register": "Daftar",
+    "logout": "Keluar"
+  },
+  "hero": {
+    "title": "Jelajahi Bali",
+    "subtitle": "Dengan Gaya",
+    "description": "Layanan rental mobil terbaik di Bali dengan durasi 10 jam, termasuk sopir berpengalaman dan bensin.",
+    "features": {
+      "driver": "Sopir profesional & berpengalaman",
+      "car": "Mobil nyaman & terawat",
+      "price": "Harga kompetitif & transparan"
+    },
+    "cta": "Pesan Sekarang"
+  },
+  "features": {
+    "title": "Kenapa Pilih Kami?",
+    "fast": "Cepat & Mudah",
+    "fastDesc": "Proses booking hanya dalam beberapa menit. Tidak perlu ribet, langsung siap jalan!",
+    "affordable": "Harga Terjangkau",
+    "affordableDesc": "Paket all-inclusive dengan harga yang sangat kompetitif dan transparan. Tanpa biaya tersembunyi!",
+    "safe": "Aman & Terpercaya",
+    "safeDesc": "Sopir bersertifikat dan asuransi lengkap untuk kenyamanan perjalanan Anda."
+  },
+  "cta": {
+    "title": "Mulai Petualangan Anda Hari Ini",
+    "subtitle": "Hubungi kami sekarang untuk mendapatkan penawaran terbaik dan tips wisata dari tim kami yang berpengalaman.",
+    "button": "Hubungi Kami"
+  },
+  "footer": {
+    "copyright": "© 2025 GiorBaliTour. Semua hak dilindungi.",
+    "powered": "Powered by Next.js & Cyber Design 🚀"
+  }
+}

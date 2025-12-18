@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "home": "Home",
+    "cars": "Cars",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Explore Bali",
+    "subtitle": "With Style",
+    "description": "Best car rental service in Bali with 10-hour duration, including experienced driver and petrol.",
+    "features": {
+      "driver": "Professional & experienced driver",
+      "car": "Comfortable & well-maintained car",
+      "price": "Competitive & transparent pricing"
+    },
+    "cta": "Book Now"
+  },
+  "features": {
+    "title": "Why Choose Us?",
+    "fast": "Fast & Easy",
+    "fastDesc": "Booking process takes only a few minutes. No hassle, ready to go!",
+    "affordable": "Affordable Price",
+    "affordableDesc": "All-inclusive package with very competitive and transparent pricing. No hidden fees!",
+    "safe": "Safe & Trusted",
+    "safeDesc": "Certified driver and complete insurance for your travel comfort."
+  },
+  "cta": {
+    "title": "Start Your Adventure Today",
+    "subtitle": "Contact us now to get the best offer and travel tips from our experienced team.",
+    "button": "Contact Us"
+  },
+  "footer": {
+    "copyright": "© 2025 GiorBaliTour. All rights reserved.",
+    "powered": "Powered by Next.js & Cyber Design 🚀"
+  }
+}

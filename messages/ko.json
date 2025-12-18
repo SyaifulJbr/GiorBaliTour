@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "home": "홈",
+    "cars": "자동차",
+    "about": "소개",
+    "contact": "연락처",
+    "login": "로그인",
+    "register": "등록",
+    "logout": "로그아웃"
+  },
+  "hero": {
+    "title": "발리 탐험",
+    "subtitle": "스타일과 함께",
+    "description": "발리 최고의 자동차 임차 서비스로, 10시간 여정, 경험 많은 운전사 및 휘발유 포함.",
+    "features": {
+      "driver": "전문적이고 경험 많은 운전사",
+      "car": "편안하고 잘 유지 관리된 자동차",
+      "price": "경쟁력 있고 투명한 가격"
+    },
+    "cta": "지금 예약하기"
+  },
+  "features": {
+    "title": "왜 우리를 선택하나요?",
+    "fast": "빠르고 쉬움",
+    "fastDesc": "예약 절차는 단 몇 분이면 완료됩니다. 번거롭지 않으며 즉시 출발할 준비가 됩니다!",
+    "affordable": "저렴한 가격",
+    "affordableDesc": "매우 경쟁력 있고 투명한 가격의 패키지입니다. 숨겨진 비용 없습니다!",
+    "safe": "안전하고 신뢰",
+    "safeDesc": "인증된 운전사와 완벽한 보험으로 편안한 여행을 보장합니다."
+  },
+  "cta": {
+    "title": "오늘 모험을 시작하세요",
+    "subtitle": "지금 연락하여 최고의 혜택과 경험 많은 팀의 여행 팁을 받으세요.",
+    "button": "연락하기"
+  },
+  "footer": {
+    "copyright": "© 2025 GiorBaliTour. 모든 권리 보유.",
+    "powered": "Next.js & Cyber Design에서 제공 🚀"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "home": "Anasayfa",
+    "cars": "Arabalar",
+    "about": "Hakkında",
+    "contact": "İletişim",
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol",
+    "logout": "Çıkış Yap"
+  },
+  "hero": {
+    "title": "Bali'yi Keşfet",
+    "subtitle": "Stille",
+    "description": "Bali'de en iyi araba kiralama hizmeti, 10 saatlik tur, tecrübeli şoför ve yakıt dahil.",
+    "features": {
+      "driver": "Profesyonel ve deneyimli şoför",
+      "car": "Rahat ve iyi bakımlı araba",
+      "price": "Rekabetçi ve şeffaf fiyatlandırma"
+    },
+    "cta": "Şimdi Rezerv Et"
+  },
+  "features": {
+    "title": "Neden Bizi Seçin?",
+    "fast": "Hızlı ve Kolay",
+    "fastDesc": "Rezervasyon işlemi sadece birkaç dakika sürer. Zahmet değil, kalkışa hazır!",
+    "affordable": "Uygun Fiyat",
+    "affordableDesc": "Çok rekabetçi ve şeffaf fiyatlandırmayla hepsi dahil paket. Gizli ücret yok!",
+    "safe": "Güvenli ve Güvenilir",
+    "safeDesc": "Sertifikalı şoför ve tam sigorta ile konforlu seyahat."
+  },
+  "cta": {
+    "title": "Bugün Macermanıza Başlayın",
+    "subtitle": "En iyi teklifimizi ve deneyimli ekibimizin seyahat ipuçlarını almak için şimdi bizimle iletişime geçin.",
+    "button": "Bize Ulaşın"
+  },
+  "footer": {
+    "copyright": "© 2025 GiorBaliTour. Tüm hakları saklıdır.",
+    "powered": "Next.js & Cyber Design tarafından desteklenmektedir 🚀"
+  }
+}

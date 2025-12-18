@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "home": "Início",
+    "cars": "Carros",
+    "about": "Sobre",
+    "contact": "Contato",
+    "login": "Entrar",
+    "register": "Registrar",
+    "logout": "Sair"
+  },
+  "hero": {
+    "title": "Explore Bali",
+    "subtitle": "Com estilo",
+    "description": "Melhor serviço de aluguel de carros em Bali com passeio de 10 horas, incluindo motorista experiente e combustível.",
+    "features": {
+      "driver": "Motorista profissional e experiente",
+      "car": "Carro confortável e bem mantido",
+      "price": "Preço competitivo e transparente"
+    },
+    "cta": "Reservar agora"
+  },
+  "features": {
+    "title": "Por que nos escolher?",
+    "fast": "Rápido e fácil",
+    "fastDesc": "O processo de reserva leva apenas alguns minutos. Sem complicações, pronto para partir!",
+    "affordable": "Preço acessível",
+    "affordableDesc": "Pacote all-inclusive com preço muito competitivo e transparente. Sem taxas ocultas!",
+    "safe": "Seguro e confiável",
+    "safeDesc": "Motorista certificado e seguro completo para conforto da sua viagem."
+  },
+  "cta": {
+    "title": "Comece sua aventura hoje",
+    "subtitle": "Entre em contato conosco agora para obter a melhor oferta e dicas de viagem de nossa equipe experiente.",
+    "button": "Entre em contato"
+  },
+  "footer": {
+    "copyright": "© 2025 GiorBaliTour. Todos os direitos reservados.",
+    "powered": "Desenvolvido por Next.js & Cyber Design 🚀"
+  }
+}

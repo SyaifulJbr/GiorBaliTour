@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply transition-colors duration-300;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cyber-darker text-white antialiased;
+  background-image: 
+    linear-gradient(
+      0deg,
+      rgba(0, 255, 255, 0.03) 1px,
+      transparent 1px
+    );
+  background-size: 100% 50px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Cyber Scanline Effect */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0.15) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Neon Glow Text */
+.neon-text {
+  @apply text-neon-cyan font-bold;
+  text-shadow: 
+    0 0 10px #00FFFF,
+    0 0 20px #00FFFF,
+    0 0 30px #00FFFF,
+    0 0 40px #0080FF;
+}
+
+.neon-text-pink {
+  @apply text-neon-pink font-bold;
+  text-shadow: 
+    0 0 10px #FF006E,
+    0 0 20px #FF006E,
+    0 0 30px #FF006E;
+}
+
+/* Neon Glow Box */
+.neon-box {
+  @apply border-2 border-neon-cyan rounded-lg bg-cyber-gray bg-opacity-20;
+  box-shadow: 
+    inset 0 0 10px rgba(0, 255, 255, 0.1),
+    0 0 20px rgba(0, 255, 255, 0.3);
+  position: relative;
+}
+
+.neon-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 255, 255, 0.1) 0%,
+    transparent 50%
+  );
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.neon-box-pink {
+  @apply border-2 border-neon-pink rounded-lg bg-cyber-gray bg-opacity-20;
+  box-shadow: 
+    inset 0 0 10px rgba(255, 0, 110, 0.1),
+    0 0 20px rgba(255, 0, 110, 0.3);
+}
+
+.neon-box-purple {
+  @apply border-2 border-neon-purple rounded-lg bg-cyber-gray bg-opacity-20;
+  box-shadow: 
+    inset 0 0 10px rgba(178, 0, 255, 0.1),
+    0 0 20px rgba(178, 0, 255, 0.3);
+}
+
+/* Button Styles */
+.btn-neon {
+  @apply px-6 py-2 rounded font-bold uppercase tracking-wider;
+  @apply border-2 border-neon-cyan text-neon-cyan;
+  @apply hover:shadow-neon-cyan;
+  @apply bg-cyber-gray hover:bg-opacity-40;
+  @apply transition-all duration-300;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-neon::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.btn-neon:hover::before {
+  left: 100%;
+}
+
+.btn-neon:hover {
+  box-shadow: 
+    0 0 10px #00FFFF,
+    0 0 20px #00FFFF,
+    inset 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+.btn-neon-pink {
+  @apply px-6 py-2 rounded font-bold uppercase tracking-wider;
+  @apply border-2 border-neon-pink text-neon-pink;
+  @apply hover:shadow-neon-pink;
+  @apply bg-cyber-gray hover:bg-opacity-40;
+  @apply transition-all duration-300;
+}
+
+.btn-neon-pink:hover {
+  box-shadow: 
+    0 0 10px #FF006E,
+    0 0 20px #FF006E,
+    inset 0 0 10px rgba(255, 0, 110, 0.2);
+}
+
+/* Input Styles */
+input, textarea, select {
+  @apply bg-cyber-gray border-2 border-neon-cyan rounded px-3 py-2;
+  @apply text-white placeholder-gray-500;
+  @apply focus:outline-none focus:border-neon-pink focus:shadow-neon-cyan;
+  @apply transition-all duration-300;
+}
+
+/* Grid Background */
+.cyber-grid {
+  background-image: 
+    linear-gradient(0deg, transparent 24%, rgba(0, 255, 255, 0.1) 25%, rgba(0, 255, 255, 0.1) 26%, transparent 27%, transparent 74%, rgba(0, 255, 255, 0.1) 75%, rgba(0, 255, 255, 0.1) 76%, transparent 77%, transparent),
+    linear-gradient(90deg, transparent 24%, rgba(0, 255, 255, 0.1) 25%, rgba(0, 255, 255, 0.1) 26%, transparent 27%, transparent 74%, rgba(0, 255, 255, 0.1) 75%, rgba(0, 255, 255, 0.1) 76%, transparent 77%, transparent);
+  background-size: 50px 50px;
+}
+
+/* Loading animation */
+@keyframes loading-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loading {
+  animation: loading-pulse 1.5s ease-in-out infinite;
+}

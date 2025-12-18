@@ -1,0 +1,40 @@
+{
+  "nav": {
+    "home": "首页",
+    "cars": "汽车",
+    "about": "关于",
+    "contact": "联系",
+    "login": "登录",
+    "register": "注册",
+    "logout": "登出"
+  },
+  "hero": {
+    "title": "探索巴厘岛",
+    "subtitle": "尽显风格",
+    "description": "巴厘岛最好的汽车租赁服务，包括10小时行程、专业司机和汽油。",
+    "features": {
+      "driver": "专业且经验丰富的司机",
+      "car": "舒适且保养良好的汽车",
+      "price": "有竞争力且透明的价格"
+    },
+    "cta": "立即预订"
+  },
+  "features": {
+    "title": "为什么选择我们?",
+    "fast": "快速简便",
+    "fastDesc": "只需几分钟即可完成预订流程。无需麻烦，随时准备出发!",
+    "affordable": "价格实惠",
+    "affordableDesc": "全包套餐，价格非常有竞争力且透明。无隐藏费用!",
+    "safe": "安全可信",
+    "safeDesc": "持证司机和完整保险，确保您的旅行舒适。"
+  },
+  "cta": {
+    "title": "今天开始您的冒险",
+    "subtitle": "立即联系我们，获取最优惠价格和我们专业团队的旅游贴士。",
+    "button": "联系我们"
+  },
+  "footer": {
+    "copyright": "© 2025 GiorBaliTour. 版权所有。",
+    "powered": "由 Next.js & Cyber Design 提供支持 🚀"
+  }
+}
